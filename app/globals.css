@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+* {
+  box-sizing: border-box;
+}
+input:focus,
+button:focus {
+  outline: 2px solid oklch(0.52 0.19 258);
+  outline-offset: 1px;
+}
+.leaflet-container {
+  font-family: Helvetica, Arial, sans-serif;
+}
